@@ -8,4 +8,8 @@ Enter the link and click "下载"
 
        [Windows](http://pan.baidu.com/s/1nuYkMQd)
 
-       Linux(to be uploaded)
+ * pre-alpha.2016.5.17
+
+       [Windows](http://pan.baidu.com/s/1pKPtWs7)
+
+       [Linux](http://pan.baidu.com/s/1i4P6jyP)
