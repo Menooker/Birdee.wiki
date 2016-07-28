@@ -1,5 +1,7 @@
 # Welcome to the Birdee wiki!
 
+Having Linux libraries dependency problems? [Try Birdee Linux library package](https://github.com/Menooker/Birdee/wiki/Linux-Runtime-library-package---sandbox)
+
 ## Pre-built binary of Birdee
 
 Enter the link and click "下载"
